@@ -12,6 +12,12 @@
   <i>🚀 Founder of Nextverse | AI Automation Engineer | Mastering Web Development in Cohort 3.0</i>
 </div>
 
+<div align="center">
+  <a href="https://kishan.gonextverse.in">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-7C3AED?style=for-the-badge&logo=apple&logoColor=white" alt="Visit my portfolio" />
+  </a>
+</div>
+
 <br/>
 
 ### 🛠️ Tech Stack & Tools
