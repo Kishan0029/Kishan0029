@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-label="hello, I'm Kishan Revankar">
+<style>
+.ink{stroke-dasharray:1;stroke-dashoffset:1;animation:write 9s cubic-bezier(.45,.05,.35,1) infinite}
+.name{opacity:0;animation:name 9s ease infinite}
+.blob{animation:drift 14s ease-in-out infinite alternate}
+@keyframes write{0%{stroke-dashoffset:1;opacity:1}35%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes name{0%,28%{opacity:0}40%,92%{opacity:1}100%{opacity:0}}
+@keyframes drift{to{transform:translate(120px,30px)}}
+@media (prefers-reduced-motion:reduce){.ink{animation:none;stroke-dashoffset:0}.name{animation:none;opacity:1}.blob{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e1065"/><stop offset=".55" stop-color="#4c1d95"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="55"/></filter>
+<clipPath id="card"><rect width="900" height="380" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="900" height="380" fill="url(#bg)"/>
+<g filter="url(#blur)" opacity=".75"><circle class="blob" cx="170" cy="90" r="120" fill="#7c3aed"/><circle class="blob" cx="600" cy="300" r="130" fill="#c026d3"/><circle class="blob" cx="760" cy="60" r="90" fill="#4f46e5"/></g>
+<rect width="900" height="36" fill="#fff" opacity=".10"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<g transform="translate(150 45)"><path class="ink" d="M 30 150 C 60 140 100 90 112 55 C 120 30 105 20 95 40 C 80 70 75 130 70 175 C 80 130 105 100 125 102 C 150 105 125 150 135 168 C 143 182 165 170 180 150 C 200 140 235 128 232 112 C 228 95 195 105 190 135 C 185 170 215 185 250 160 C 285 135 325 80 328 48 C 330 20 308 22 300 55 C 290 95 280 170 305 175 C 322 178 340 165 352 148 C 385 115 408 75 408 48 C 408 20 388 22 380 55 C 370 95 360 170 385 175 C 402 178 418 165 432 145 C 445 120 465 103 485 105 C 512 108 510 150 490 168 C 470 185 440 178 440 152 C 440 125 462 105 485 105 C 495 125 520 135 565 118" pathLength="1" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="name" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#fff">
+<text x="450" y="292" font-size="30" font-weight="600">I'm Kishan Revankar</text>
+<text x="450" y="328" font-size="17" opacity=".82">Founder of Nextverse  ·  AI Automation Engineer  ·  Web Developer</text>
+</g>
+</g>
+</svg>

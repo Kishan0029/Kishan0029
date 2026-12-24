@@ -1,24 +1,15 @@
-<h1 align="center">Hi there, I'm Kishan! 👋</h1>
-
 <div align="center">
-  <a href="#">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Passionate+Web+Developer;AI+Automation+Engineer;Founder+Nextverse;Lifelong+Learner" alt="Typing SVG" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <i>🚀 Founder of Nextverse | AI Automation Engineer | Mastering Web Development in Cohort 3.0</i>
+  <a href="https://kishan.gonextverse.in"><img src="assets/hello.svg" width="100%" alt="hello, I'm Kishan Revankar: Founder of Nextverse, AI Automation Engineer, Web Developer" /></a>
 </div>
 
 <div align="center">
-  <a href="https://kishan.gonextverse.in">
-    <img src="https://img.shields.io/badge/Visit_My_Portfolio-7C3AED?style=for-the-badge&logo=apple&logoColor=white" alt="Visit my portfolio" />
-  </a>
+  <a href="https://kishan.gonextverse.in"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=apple&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/kishanrevankar29/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Kishan__29"><img src="https://img.shields.io/badge/Twitter-5B21B6?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
+  <a href="https://www.instagram.com/kishan_revankar_29/"><img src="https://img.shields.io/badge/Instagram-4C1D95?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </div>
 
-<br/>
+<p align="center"><i>🚀 Mastering Web Development in Cohort 3.0</i></p>
 
 ### 🛠️ Tech Stack & Tools
 
@@ -33,18 +24,9 @@
 ### 📊 GitHub Metrics
 
 <div align="center">
-  <a href="#">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Kishan0029&show_icons=true&theme=radical" alt="GitHub Stats" />
-  </a>
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Kishan0029&show_icons=true&hide_border=true&bg_color=1e1145&title_color=c4b5fd&text_color=ede9fe&icon_color=c084fc&ring_color=a855f7" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Kishan0029&hide_border=true&background=1e1145&ring=a855f7&fire=e879f9&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=a5a0c8&stroke=4c1d95" alt="GitHub Streak" />
   <br/><br/>
-  <a href="#">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kishan0029&theme=radical" alt="GitHub Streak" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
   <a href="#">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kishan0029/Kishan0029/output/github-contribution-grid-snake-dark.svg?palette=github-dark">
@@ -59,34 +41,68 @@
 ### 📂 Featured Projects
 
 #### 🌐 Client Websites & Agencies
-- **[Nextverse](https://github.com/Kishan0029/nextverse-website)** - Official website for Nextverse agency.
-- **[MH Design and Build](https://github.com/Kishan0029/mh-design-build)** - Professional website for MH Design and Build.
-- **[Skin & Hair Solutions](https://github.com/Kishan0029/skin-hair-solutions)** - Clinic website for Skin and Hair Solutions.
-- **[Dotcreators Agency](https://github.com/Kishan0029/dotcreators-agency)** - Event website made in collaboration with Dotlabs Agency.
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/nextverse-website">Nextverse</a></h4>
+<p>Official website for Nextverse agency.</p>
+</td>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/mh-design-build">MH Design and Build</a></h4>
+<p>Professional website for MH Design and Build.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/skin-hair-solutions">Skin &amp; Hair Solutions</a></h4>
+<p>Clinic website for Skin and Hair Solutions.</p>
+</td>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/dotcreators-agency">Dotcreators Agency</a></h4>
+<p>Event website made in collaboration with Dotlabs Agency.</p>
+</td>
+</tr>
+</table>
 
 #### 💻 Web Applications
-- **[Hotel Service Manager](https://github.com/Kishan0029/hotel-service-manager)** - Management software built for Regenta Resort Belgaum, a 5-star resort.
-- **[Belgaonkar Fitness App](https://github.com/Kishan0029/belgaonkar-fitness-app)** - Complete mobile-first gym management application.
-- **[Asteria Medbot](https://github.com/Kishan0029/asteria-medbot)** - Automation admin frontend connected with n8n to automate WhatsApp client bookings.
-- **[Fitness Forge](https://github.com/Kishan0029/fitness-forge)** - Comprehensive gym and fitness website.
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/hotel-service-manager">Hotel Service Manager</a></h4>
+<p>Management software built for Regenta Resort Belgaum, a 5-star resort.</p>
+</td>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/belgaonkar-fitness-app">Belgaonkar Fitness App</a></h4>
+<p>Complete mobile-first gym management application.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/asteria-medbot">Asteria Medbot</a></h4>
+<p>Automation admin frontend connected with n8n to automate WhatsApp client bookings.</p>
+</td>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/fitness-forge">Fitness Forge</a></h4>
+<p>Comprehensive gym and fitness website.</p>
+</td>
+</tr>
+</table>
 
 #### 🛒 E-commerce & Business
-- **[Nova Finds](https://github.com/Kishan0029/nova-finds)** - Modern e-commerce platform.
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h4>📁 <a href="https://github.com/Kishan0029/nova-finds">Nova Finds</a></h4>
+<p>Modern e-commerce platform.</p>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 <br/>
-
-### 🤝 Connect with me
-<div align="center">
-  <a href="https://x.com/Kishan__29" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://www.linkedin.com/in/kishanrevankar29/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/kishan_revankar_29/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</div>
 
 ---
 <div align="center">
